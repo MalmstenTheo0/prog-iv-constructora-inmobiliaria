@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Propiedades en venta y alquiler en CABA y GBA — BuildCore Inmobiliaria.">
+  <title>Inmobiliaria — BuildCore</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="../index.html" class="logo" translate="no">Build<span>Core</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú de navegación">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul class="main-nav" id="main-nav">
+          <li><a href="../index.html">Home</a></li>
+          <li class="nav-dropdown">
+            <button class="nav-link" aria-expanded="false" aria-haspopup="true">
+              Servicios
+              <svg class="nav-dropdown__icon" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg>
+            </button>
+            <ul class="nav-dropdown__menu" role="menu">
+              <li role="none"><a href="construccion.html" role="menuitem">Construcción</a></li>
+              <li role="none"><a href="inmobiliaria.html" role="menuitem">Inmobiliaria</a></li>
+              <li role="none"><a href="publicar-busqueda.html" role="menuitem">Publicar mi Búsqueda</a></li>
+              <li role="none"><a href="intelligence.html" role="menuitem">BuildCore Intelligence</a></li>
+            </ul>
+          </li>
+          <li><a href="../proyectos.html">Proyectos</a></li>
+          <li><a href="../nosotros.html">Nosotros</a></li>
+          <li><a href="../contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero--compact">
+      <div class="container">
+        <h1>Inmobiliaria</h1>
+        <p>Venta y alquiler de propiedades seleccionadas en CABA y GBA. Asesoramiento integral en cada operación.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters property-filters reveal" role="group" aria-label="Filtrar propiedades">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">Todas</button>
+          <button class="filter-btn" data-filter="venta" aria-pressed="false">En Venta</button>
+          <button class="filter-btn" data-filter="alquiler" aria-pressed="false">En Alquiler</button>
+        </div>
+
+        <div class="property-grid">
+          <article class="property-card reveal" data-type="venta">
+            <div class="property-card__image">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Departamento de lujo en Palermo con terraza" width="600" height="375" loading="lazy">
+              <span class="property-card__badge">Venta</span>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__price">USD 285.000</div>
+              <div class="property-card__location">Palermo Hollywood, CABA</div>
+              <div class="property-card__features">
+                <span>3 amb.</span>
+                <span>85 m²</span>
+                <span>2 baños</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-type="alquiler">
+            <div class="property-card__image">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Loft moderno en Belgrano" width="600" height="375" loading="lazy">
+              <span class="property-card__badge property-card__badge--rent">Alquiler</span>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__price">USD 1.200 / mes</div>
+              <div class="property-card__location">Belgrano R, CABA</div>
+              <div class="property-card__features">
+                <span>2 amb.</span>
+                <span>62 m²</span>
+                <span>1 baño</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-type="venta">
+            <div class="property-card__image">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Casa con jardín en San Isidro" width="600" height="375" loading="lazy">
+              <span class="property-card__badge">Venta</span>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__price">USD 420.000</div>
+              <div class="property-card__location">San Isidro, GBA Norte</div>
+              <div class="property-card__features">
+                <span>5 amb.</span>
+                <span>220 m²</span>
+                <span>3 baños</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-type="alquiler">
+            <div class="property-card__image">
+              <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=80" alt="Departamento luminoso en Recoleta" width="600" height="375" loading="lazy">
+              <span class="property-card__badge property-card__badge--rent">Alquiler</span>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__price">USD 1.800 / mes</div>
+              <div class="property-card__location">Recoleta, CABA</div>
+              <div class="property-card__features">
+                <span>3 amb.</span>
+                <span>95 m²</span>
+                <span>2 baños</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-type="venta">
+            <div class="property-card__image">
+              <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80" alt="Penthouse con vista panorámica en Puerto Madero" width="600" height="375" loading="lazy">
+              <span class="property-card__badge">Venta</span>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__price">USD 650.000</div>
+              <div class="property-card__location">Puerto Madero, CABA</div>
+              <div class="property-card__features">
+                <span>4 amb.</span>
+                <span>180 m²</span>
+                <span>3 baños</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-type="alquiler">
+            <div class="property-card__image">
+              <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&q=80" alt="Departamento en Tigre con vista al río" width="600" height="375" loading="lazy">
+              <span class="property-card__badge property-card__badge--rent">Alquiler</span>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__price">USD 950 / mes</div>
+              <div class="property-card__location">Tigre, GBA Norte</div>
+              <div class="property-card__features">
+                <span>2 amb.</span>
+                <span>55 m²</span>
+                <span>1 baño</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state property-empty" style="display: none;">
+          <p>No hay propiedades que coincidan con el filtro seleccionado.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container reveal">
+        <h2>¿No encontrás lo que buscás?</h2>
+        <p>Publicá tu búsqueda y dejá que las propiedades correctas te encuentren a vos.</p>
+        <a href="publicar-busqueda.html" class="btn btn--primary">Publicar mi Búsqueda</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo" translate="no">Build<span>Core</span></a>
+          <p>Constructora e inmobiliaria con presencia en CABA y GBA.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="construccion.html">Construcción</a></li>
+            <li><a href="inmobiliaria.html">Inmobiliaria</a></li>
+            <li><a href="publicar-busqueda.html">Publicar mi Búsqueda</a></li>
+            <li><a href="intelligence.html">BuildCore Intelligence</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="../nosotros.html">Nosotros</a></li>
+            <li><a href="../proyectos.html">Proyectos</a></li>
+            <li><a href="../contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li>Av. del Libertador 5800, CABA</li>
+            <li><a href="tel:+541143567890">+54 11 4356-7890</a></li>
+            <li><a href="mailto:info@buildcore.com.ar">info@buildcore.com.ar</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 BuildCore. Todos los derechos reservados.</span>
+        <span>CABA &amp; GBA — Argentina</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/images.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/forms.js" defer></script>
+</body>
+</html>
